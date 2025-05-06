@@ -1,0 +1,1 @@
+Welcome to the Old-gods-game wiki!
